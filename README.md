@@ -40,7 +40,6 @@ Dữ liệu được ghi nhận, tổng hợp và so sánh thông qua các công
 - `setup/`: Hướng dẫn thiết lập môi trường thực nghiệm.
 - `data/`: Dữ liệu đo đạc và bảng tổng hợp kết quả thực nghiệm.
 - `progress-report/`: Báo cáo tiến độ thực hiện đồ án.
-- `thesis/doc/`: Báo cáo đồ án định dạng Word.
 - `thesis/pdf/`: Báo cáo đồ án định dạng PDF.
 - `thesis/abs/`: Tóm tắt nội dung đồ án.
 - `thesis/refs/`: Tài liệu tham khảo.
